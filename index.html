@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>testicle typing</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='10' cy='15' r='8' fill='%23e0a458'/%3E%3Ccircle cx='22' cy='18' r='8' fill='%23c98b40'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="fade">
+  <button id="logo" aria-label="testicle typing, new test">
+    <svg viewBox="0 0 34 34" width="34" height="34" aria-hidden="true"><g><path d="M17 0V8M17 6 9 16M17 6l8 12" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="9.5" cy="20" r="7.5"/><circle cx="24.5" cy="24" r="7.5"/></g></svg>
+    <span>testicle typing</span>
+  </button>
+  <div><button id="openProfile">profile</button><button id="openSettings">settings</button></div>
+</header>
+
+<main id="test">
+  <nav id="bar" class="fade" aria-label="Test options"></nav>
+  <div id="live"><span id="counter"></span><span id="liveWpm"></span><span id="health" hidden><span id="healthText"></span><i><b id="healthBar"></b></i></span></div>
+  <div id="viewport">
+    <div id="words" aria-label="Words to type"></div>
+    <div id="away" hidden>click to resume handling</div>
+  </div>
+  <input id="typer" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Type here" tabindex="-1">
+  <div id="under" class="fade"><button id="restart">restart</button></div>
+  <div id="slotTest"><canvas id="stage" aria-hidden="true"></canvas></div>
+</main>
+
+<main id="results" hidden>
+  <div id="top">
+    <div id="verdict">
+      <h1 id="rank"></h1>
+      <p id="quip"></p>
+      <div id="big"><div><span>wpm</span><strong id="rWpm"></strong></div><div><span>accuracy</span><strong id="rAcc"></strong></div></div>
+      <p id="pb"></p>
+    </div>
+    <div id="slotResults"></div>
+  </div>
+  <dl id="stats"></dl>
+  <div id="chartBox">
+    <div id="legend"><span><svg width="22" height="8"><path d="M0 4h22" class="lw"/></svg>wpm</span><span><svg width="22" height="8"><path d="M0 4h22" class="lr"/></svg>raw</span><span><svg width="10" height="10"><path d="M1 1l8 8M9 1l-8 8" class="le"/></svg>typo</span></div>
+    <div id="chart"></div>
+    <div id="tip" hidden></div>
+  </div>
+  <div id="actions"><button id="next">next test</button><button id="again">same words</button><button id="copy">copy result</button></div>
+  <details id="data"><summary>chart data</summary><div id="table"></div></details>
+</main>
+
+<footer class="fade"><span><kbd>tab</kbd> then <kbd>enter</kbd> restart</span><span><kbd>esc</kbd> settings</span></footer>
+
+<dialog id="settings" aria-labelledby="sTitle">
+  <form method="dialog">
+    <h2 id="sTitle">settings</h2>
+    <label>theme<select name="theme"></select></label>
+    <label>font size<input type="range" name="fontSize" min="18" max="44" step="2"></label>
+    <label>smooth caret<input type="checkbox" name="smoothCaret"></label>
+    <label>live wpm<input type="checkbox" name="liveWpm"></label>
+    <label>ball physics<select name="physics"><option>full<option>calm<option>off</select></label>
+    <label>fragile mode<input type="checkbox" name="fragile"></label>
+    <p>Fragile mode: every typo costs 10 health. Ten correct letters in a row restore 2.</p>
+    <button value="close">done</button>
+  </form>
+</dialog>
+<dialog id="profile" aria-labelledby="pTitle">
+  <form method="dialog">
+    <h2 id="pTitle" tabindex="-1" autofocus>profile</h2>
+    <dl id="pStats"></dl>
+    <table id="pTable"></table>
+    <p>Best of all your runs at each length, with or without punctuation, numbers or fragile mode.</p>
+    <button value="close">done</button>
+  </form>
+</dialog>
+<script src="words.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

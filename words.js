@@ -1,0 +1,61 @@
+const list = s => [...new Set(s.trim().split(/\s+/))];
+const WORDS = list(`the be of and a to in he have it that for they with as not on she at by this we you do but from or which one would all will there say who make when can more if no man out other so what time up go about than into could state only new year some take come these know see use get like then first any work now may such give over think most even find day also after way many must look before great back through long where much should well people down own just because good each those feel seem how high too place little world very still hand old life tell write become here show house both between need mean call under last right move thing school never same another begin while number part turn real leave might want point form off child few small since against ask late home large person end open follow during without again hold around head word plan run keep face fact group play stand early course change help line set put close case city night side light always story boy girl door food game car dog cat red blue big water room money book best sure talk walk read live love left next stop start`);
+const QUOTES = {
+short: [
+"A man is only as steady as the things that hang beneath him.",
+"Never trust a chair you have not checked first with your hand.",
+"He sat down with confidence and stood up with knowledge.",
+"The fence was lower than he thought, but not low enough.",
+"My grandfather left me two things, and one hung lower.",
+"Cold water does not care how brave you were on the beach.",
+"Two is company, three is a medical appointment."],
+medium: [
+"The doctor asked him to turn his head and cough. He did so with such dignity that the nurse briefly considered applauding, then remembered where she was.",
+"There are two kinds of people in this world: those who check the crossbar before riding a bicycle, and those who speak in a slightly higher voice for the rest of the week.",
+"Dave believed his lucky shorts were the secret to winning. His teammates believed the shorts were simply too short, and that the other team was distracted by concern.",
+"Every family has an heirloom that must be protected at all costs. Ours was kept in a velvet pouch, and for legal reasons I should explain that it was a pair of marbles.",
+"The squirrel looked at his two finest walnuts and felt something close to pride. Winter would come, as it always did, but he would meet it fully equipped."],
+long: [
+"The museum's newest exhibit was a pair of perfectly round stones, hung side by side from a single rope. Critics called it a bold meditation on balance. Visitors called it what it was. The artist, when asked directly, stared out of the window for a full minute and said only that the left one had always been slightly lower.",
+"It was a quiet afternoon at the park until the dog, the frisbee and my uncle all arrived at the same point in space. The dog was fine. The frisbee was fine. My uncle lowered himself onto the grass very slowly, like a ship going down with honour, and asked us in a small clear voice to please continue the picnic without him.",
+"In the old country they tell a story about a blacksmith who forged himself a pair made of brass. He clanged when he walked and could never sneak up on anyone, but he feared no goat, no gate and no low branch. He lived to be ninety, and at his funeral the church bells rang without anybody touching them.",
+"Good posture begins at the top and ends somewhere around the middle. Sit tall, relax your shoulders and allow everything else to find its own natural level. Do not cross your legs in a hurry. Great typists throughout history have learned this lesson exactly once, and not one of them has ever needed to be told a second time."]
+};
+const SENTENCES = [
+"He sat down too fast and stood up very slowly.",
+"The dog ran off with my left shoe.",
+"Never jump a fence in tight pants.",
+"My uncle fell off the boat again.",
+"She laughed so hard that milk came out.",
+"The water was much too cold for swimming.",
+"I told him not to sit on that chair.",
+"Two squirrels had a fight over one nut.",
+"We lost the ball in the tall grass.",
+"He took one to the groin and kept on playing.",
+"The cat looked at me like I owed it money.",
+"Grandpa still rides his bike without a seat.",
+"Keep your hands up and your knees together.",
+"Nobody told him the wall was wet paint.",
+"The goat did not like the way he walked.",
+"I only came here for the free food.",
+"They hang around all day and do no work.",
+"He slid down the rail and met the post.",
+"My best shorts have a hole in the back.",
+"The baby kicked him right where it hurts.",
+"Always check the bench before you sit down.",
+"It was a good plan until we tried it.",
+"The old man can still dance all night.",
+"Someone put a frog in the lunch box.",
+"Ryder swings left and Parker swings right.",
+"Parker said it was cold but Ryder already knew.",
+"The ball bounced twice and then hit the coach.",
+"You can not run fast while holding a melon.",
+"He sneezed and his belt broke in half.",
+"Our team lost but we had better snacks.",
+"The horse moved and he did not.",
+"Do not slide down a hot metal slide.",
+"My phone fell in the soup at dinner.",
+"She threw the ball and he forgot to catch it.",
+"The tiny car had nine big men inside.",
+"I woke up late and wore two left shoes."
+];
