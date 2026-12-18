@@ -732,7 +732,7 @@ const results = (() => {
       dt.textContent = k; dd.textContent = v; d.append(dt, dd); return d;
     }));
     $('table').innerHTML = '<table><tr><th>second<th>wpm<th>raw<th>typos</tr>' + r.series.map(p => `<tr><td>${+p.t.toFixed(1)}<td>${n0(p.wpm)}<td>${n0(p.raw)}<td>${p.typos}</tr>`).join('') + '</table>';
-    summary = `testicle typing: ${$('rank').textContent}\n${n0(r.wpm)} wpm, ${$('rAcc').textContent} accuracy, ${n0(r.raw)} raw, ${n0(r.consistency)}% consistency\n${modeName(r)}\n${$('quip').textContent}`;
+    summary = `testie typers: ${$('rank').textContent}\n${n0(r.wpm)} wpm, ${$('rAcc').textContent} accuracy, ${n0(r.raw)} raw, ${n0(r.consistency)}% consistency\n${modeName(r)}\n${$('quip').textContent}`;
     $('copy').textContent = 'copy result';
     draw();
     scrollTo(0, 0);

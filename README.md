@@ -1,4 +1,4 @@
-# testicle typing
+# testie typers
 
 A typing test with two balls attached. Type well and they swing. Make a typo and they get punched.
 
